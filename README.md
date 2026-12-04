@@ -1,6 +1,6 @@
 # Krishna Clinic QR Catalogue
 
-A static, single page catalogue template for Krishna Clinic in Cuttack, Odisha. It contains 10 medicine information cards, 25 procedure information cards, and 3 illustrative general bed tariff cards. Each record has its own stable ID and detail link.
+A static, single page catalogue template for Krishna Clinic in Cuttack, Odisha. It contains 10 medicine information cards, 25 procedure information cards, 3 illustrative general bed tariff cards, and 3 saline bottle products. Each of the 41 records has its own stable ID and detail link. Existing IDs and item links are retained for printed QR labels.
 
 ## Important review before publishing
 
@@ -21,7 +21,7 @@ Medicine amounts assume the pack sizes stated on each medicine detail card. Thes
 
 ## Use
 
-- Browse Medicines, Procedures & Operations, and Bed Charges.
+- Browse Medicines, Procedures & Operations, Bed Charges, and Saline Bottles.
 - Search the current section and filter medicines or procedures by category.
 - Open a card for details. Use **Print QR** for one entry, **Print section QR** for the selected section, or **Print all QR** for the full catalogue.
 - QR generation uses QRCode.js from cdnjs and needs internet access. If the library does not load or QR generation fails, the page shows an error and does not start printing.
@@ -30,6 +30,6 @@ The print layout targets A4 paper with three columns, consistent label sizing, a
 
 ## Data and maintenance
 
-Edit the `data` object in `index.html`. Keep IDs unique and URL-safe (`a-z`, `0-9`, and hyphens), and give every entry a non-empty name, category, description, price label, and detail fields. The page validates duplicate IDs and names plus required data at startup. Prices should remain clearly marked as unverified until approved by the clinic.
+Edit the `data` object in `index.html`. Keep IDs unique and URL-safe (`a-z`, `0-9`, and hyphens), and give every entry a non-empty name, category, description, price label, and detail fields. The page validates duplicate IDs and names plus required data at startup. All detail views display the clinic name and AB PM-JAY scheme heading. Prices should remain clearly marked as unverified until approved by the clinic.
 
 There is no backend or admin panel. GitHub Pages serves the site as static HTML.
