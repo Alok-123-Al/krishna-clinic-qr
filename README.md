@@ -13,6 +13,12 @@ This is a template, not a verified clinic service directory. Confirm the clinic 
 3. Wait for the Pages deployment to finish and open the published HTTPS URL. Test a known item link such as `?item=med-paracetamol-500` and an invalid ID such as `?item=not-a-real-item`.
 4. Generate and print labels only from the deployed public HTTPS page. Printing is blocked on `file:`, HTTP, localhost, and private-network addresses. If the deployed URL changes, regenerate all labels.
 
+## Price disclaimer
+
+All listed prices are illustrative reference prices and are not confirmed clinic tariffs. Please verify actual prices with the clinic.
+
+Medicine amounts assume the pack sizes stated on each medicine detail card. These values are reference examples, not clinic prices.
+
 ## Use
 
 - Browse Medicines, Procedures & Operations, and Bed Charges.
